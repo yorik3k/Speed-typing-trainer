@@ -1,0 +1,15 @@
+# Build
+build/
+*.o
+*.a
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# App data
+profile.json
+results.csv
+*.png
