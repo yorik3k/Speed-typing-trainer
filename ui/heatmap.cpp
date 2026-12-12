@@ -39,7 +39,6 @@ void HeatmapWidget::rebuild(Layout layout) {
 
 void HeatmapWidget::setData(const QHash<QChar,double>& keyProblem, Layout layout) {
     rebuild(layout);
-    // обходим все QLabel с property "key"
     for (QLabel* lbl : findChildren<QLabel*>()) {
         if (!lbl->property("key").isValid()) continue;
         QChar c = lbl->property("key").toString()[0];

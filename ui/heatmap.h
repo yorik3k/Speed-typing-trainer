@@ -4,7 +4,7 @@
 #include <QChar>
 #include "core/model.h"
 
-class QGridLayout;
+class QVBoxLayout;
 
 class HeatmapWidget : public QWidget {
     Q_OBJECT
@@ -13,6 +13,6 @@ public:
     void setData(const QHash<QChar,double>& keyProblem, Layout layout);
 
 private:
-    QGridLayout* rows_ = nullptr;
+    QVBoxLayout* rows_ = nullptr;
     void rebuild(Layout layout);
 };
